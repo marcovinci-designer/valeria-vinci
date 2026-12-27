@@ -1,0 +1,39 @@
+{
+  "Velisquene-Black": [
+    "hbar"
+  ],
+  "Velisquene-BlackItalic": [
+    "hbar"
+  ],
+  "Velisquene-Bold": [
+    "ae",
+    "iogonek",
+    "iogonek.dotless",
+    "section"
+  ],
+  "Velisquene-BoldItalic": [
+    "ae",
+    "iogonek",
+    "iogonek.dotless"
+  ],
+  "Velisquene-Light": [
+    "cent",
+    "jcircumflex",
+    "uni0145",
+    "uni0237"
+  ],
+  "Velisquene-LightItalic": [
+    "jcircumflex",
+    "uni0237"
+  ],
+  "Velisquene-Medium": [
+    "iogonek",
+    "iogonek.dotless"
+  ],
+  "Velisquene-SemiBold": [
+    "section"
+  ],
+  "Velisquene-SemiBoldItalic": [
+    "section"
+  ]
+}

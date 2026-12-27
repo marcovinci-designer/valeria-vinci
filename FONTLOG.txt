@@ -1,0 +1,15 @@
+FONTLOG for Velisquene
+Designed by Marco Vinci
+https://marcovinci.net
+
+2026-12-27  Version 1.000
+- First candidate release under the SIL Open Font License 1.1.
+- Rebuilt 12 static TrueType styles from UFO 3 sources.
+- Added all 61 missing Latin Core mappings, fourteen combining marks and auxiliary characters.
+- Added mark and mark-to-mark attachment, dotless substitutions and ligature carets.
+- Harmonized vertical metrics and mathematical advances. Revised contours and names.
+- Added TrueType autohinting, a STAT table, WOFF2 exports, a specimen and regression tests.
+
+Credits and contributions
+Marco Vinci — design and project direction
+Please describe changes by version and date when publishing a modification.
