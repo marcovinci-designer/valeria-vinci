@@ -1,6 +1,9 @@
-FONTLOG for Velisquene
+FONTLOG for Valeria Vinci
 Designed by Marco Vinci
 https://marcovinci.net
+
+2026-12-27 • 1.001
+Collection update and family naming review.
 
 2026-12-27  Version 1.000
 - First candidate release under the SIL Open Font License 1.1.

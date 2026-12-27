@@ -1,6 +1,6 @@
-# Velisquene quality review
+# Valeria Vinci quality review
 
-Static version 1.000 · 12 styles · 27 December 2026
+Static version 1.001 · 12 styles · 27 December 2026
 
 | Google Fonts profile | PASS | WARN | INFO | SKIP | FAIL | ERROR | FATAL |
 |---|---:|---:|---:|---:|---:|---:|---:|

@@ -1,39 +1,39 @@
 {
-  "Velisquene-Black": [
+  "ValeriaVinci-Black": [
     "hbar"
   ],
-  "Velisquene-BlackItalic": [
+  "ValeriaVinci-BlackItalic": [
     "hbar"
   ],
-  "Velisquene-Bold": [
+  "ValeriaVinci-Bold": [
     "ae",
     "iogonek",
     "iogonek.dotless",
     "section"
   ],
-  "Velisquene-BoldItalic": [
+  "ValeriaVinci-BoldItalic": [
     "ae",
     "iogonek",
     "iogonek.dotless"
   ],
-  "Velisquene-Light": [
+  "ValeriaVinci-Light": [
     "cent",
     "jcircumflex",
     "uni0145",
     "uni0237"
   ],
-  "Velisquene-LightItalic": [
+  "ValeriaVinci-LightItalic": [
     "jcircumflex",
     "uni0237"
   ],
-  "Velisquene-Medium": [
+  "ValeriaVinci-Medium": [
     "iogonek",
     "iogonek.dotless"
   ],
-  "Velisquene-SemiBold": [
+  "ValeriaVinci-SemiBold": [
     "section"
   ],
-  "Velisquene-SemiBoldItalic": [
+  "ValeriaVinci-SemiBoldItalic": [
     "section"
   ]
 }

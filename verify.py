@@ -10,9 +10,9 @@ data=[]
 for path in sorted(Path('fonts').glob('*/*.ttf')):
  f=TTFont(path);m=f.getBestCmap();assert core<=set(m)
  assert not ots.sanitize(str(path),capture_output=True).returncode,path
- assert f['name'].getDebugName(9)=='Marco Vinci' and f['name'].getDebugName(5)=='Version 1.000'
+ assert f['name'].getDebugName(9)=='Marco Vinci' and f['name'].getDebugName(5)=='Version 1.001'
  assert f['OS/2'].fsSelection&128 and f['OS/2'].achVendID=='MCVI'
- assert f['head'].fontRevision==1 and f['head'].yMax<=1100 and f['head'].yMin>=-300
+ assert round(f['head'].fontRevision,3)==1.001 and f['head'].yMax<=1100 and f['head'].yMin>=-300
  assert all(x in f for x in ('fpgm','prep','STAT','GDEF','GSUB','GPOS'))
  assert f['GDEF'].table.LigCaretList.LigGlyphCount>=9
  assert len({f['hmtx'][m[ord(c)]][0] for c in '+−=÷×±<>'})==1
@@ -30,7 +30,7 @@ for path in sorted(Path('fonts').glob('*/*.ttf')):
  assert all(len(run(s))==1 for s in ['fi','ff','fl','ffi','ffl'])
  assert run('agR',ss01=True)!=run('agR') and run('AV')!=run('AV',kern=False)
  family=path.name.split('-')[0]
- for s in dict(Neraveld='ct st Th tt',Kravexto='VE TR IX XA',Mivolqa='fu or ra oo',Velisquene='Ve um mi ia',Oqtrivo='tt ri ti rt')[family].split():assert len(run(s,dlig=True))==1
+ for s in dict(Serenia='ct st Th tt',FedroVinci='VE TR IX XA',Morbia='fu or ra oo',ValeriaVinci='Ve um mi ia',QuadraVinci='tt ri ti rt')[family].split():assert len(run(s,dlig=True))==1
  data.append([path.name,len(core),len(m),len(f.getGlyphOrder()),len(samples),len([x for x in core if ud.category(chr(x))=='Mn']),'PASS',hashlib.sha256(path.read_bytes()).hexdigest()])
 with open(out/'verification.csv','w') as w:
  writer=csv.writer(w);writer.writerow(['File','Latin Core','Unicode','Glyphs','NFC=NFD','Marks','OTS and shaping','SHA256']);writer.writerows(data)
